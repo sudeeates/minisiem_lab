@@ -55,6 +55,8 @@ Risk değerlendirmesi	Şifrelenmemiş iletişim nedeniyle bazı bilgilerin ağ �
 <img width="1600" height="899" alt="Ekran görüntüsü 2026-12-08 131129" src="https://github.com/user-attachments/assets/769535af-27bf-4bad-9b13-c02ba145dc6f" />
 <img width="1599" height="760" alt="Ekran görüntüsü 2026-12-08 131930" src="https://github.com/user-attachments/assets/8d1f2c5f-c0c1-4e25-95c4-84452bbfb505" />
 <img width="1600" height="899" alt="Ekran görüntüsü 2026-12-08 132403" src="https://github.com/user-attachments/assets/8b14b5d9-5056-49d6-93dd-3e5c54567ea0" />
+<img width="1600" height="427" alt="WhatsApp Image 2026-12-08 at 18 28 23" src="https://github.com/user-attachments/assets/2f802d66-50dc-492b-9a17-ebf63ed31781" />
+<img width="1082" height="468" alt="WhatsApp Image 2026-12-08 at 18 28 42" src="https://github.com/user-attachments/assets/bc62640e-9c2d-4d17-a24f-e5e28076e284" />
 <img width="1600" height="840" alt="Ekran görüntüsü 2026-12-08 132441" src="https://github.com/user-attachments/assets/fddd3234-4790-48c0-b868-fea8e73ba077" />
 <img width="1600" height="849" alt="Ekran görüntüsü 2026-12-08 132613" src="https://github.com/user-attachments/assets/56abc203-2b3b-4dc2-96e8-804241d8b2e0" />
 <img width="1600" height="849" alt="Ekran görüntüsü 2026-12-08 132613" src="https://github.com/user-attachments/assets/ccb4391f-0448-46f0-8a4c-d576c60eb817" />
